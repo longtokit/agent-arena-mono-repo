@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Team id | `arena-xxxxxxxxxx` |
+| Team id | `arena-nwnyykuc8j` |
 | Built with | MCP / Solana Agent Kit / SDK / Eliza / GOAT / Other |
 | Demo | https://youtu.be/… |
 | Contact | X @… |
