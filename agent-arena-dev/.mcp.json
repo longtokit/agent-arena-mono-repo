@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "longtokit": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "create-longtokit@latest",
+        "mcp",
+        "--dir",
+        "."
+      ]
+    }
+  }
+}
